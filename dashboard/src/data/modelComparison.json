@@ -1,0 +1,7 @@
+{
+  "models": ["Baseline Inception-V3", "GAN-Augmented Inception-V3"],
+  "accuracy": [0.941, 0.956],
+  "precision": [0.921, 0.942],
+  "recall": [0.948, 0.961],
+  "f1_score": [0.933, 0.951]
+}
