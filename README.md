@@ -312,21 +312,17 @@ python classifier/evaluate.py
 
 ### Dashboard Interface
 
-```text
-Add screenshot: screenshots/dashboard.png
-```
+### Dashboard Interface
+
+![Dashboard Interface](screenshots/dashboard.png)
 
 ### GAN Training Progress
 
-```text
-Add screenshot: screenshots/gan_training.png
-```
+![GAN Training Progress](screenshots/gan_training.png)
 
 ### Confusion Matrix
 
-```text
-Add screenshot: screenshots/confusion_matrix.png
-```
+![Confusion Matrix](screenshots/confusion_matrix.png)
 
 ---
 
