@@ -312,8 +312,6 @@ python classifier/evaluate.py
 
 ### Dashboard Interface
 
-### Dashboard Interface
-
 ![Dashboard Interface](screenshots/dashboard.png)
 
 ### GAN Training Progress
